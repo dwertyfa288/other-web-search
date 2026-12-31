@@ -2,7 +2,7 @@
 id = "other-web-search"
 # Astra 0.2.9 shows this name untranslated in its list of search providers.
 name = "Other Web Search / Другой веб-поиск"
-version = "0.2.0"
+version = "0.1.0"
 description = "Search the web in Astra with Brave Search, Tavily or Exa on your own API key, or with your own SearXNG"
 author = "dwertyfa"
 license = "MIT"

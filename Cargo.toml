@@ -1,6 +1,6 @@
 [package]
 name = "other_web_search"
-version = "0.2.0"
+version = "0.1.0"
 authors = ["dwertyfa"]
 edition = "2024"
 license = "MIT"
