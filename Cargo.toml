@@ -1,0 +1,18 @@
+[package]
+name = "other_web_search"
+version = "0.2.0"
+authors = ["dwertyfa"]
+edition = "2024"
+license = "MIT"
+description = "Brave Search, Tavily, Exa or your own SearXNG as Astra's web search"
+
+[dependencies]
+astra-plugin-sdk = "0.7.7"
+chrono = { version = "0.4", default-features = false, features = ["alloc", "now"] }
+# The operating system's certificates and proxy: the ones the person's browser already uses.
+reqwest = { version = "0.12", default-features = false, features = ["json", "http2", "rustls-tls-native-roots", "system-proxy"] }
+tracing = "0.1"
+
+[profile.release]
+lto = "thin"
+strip = true

@@ -1,0 +1,20 @@
+{
+  "locales": {
+    "ru": {
+      "config.ask_first.description": "e787b37fadaf",
+      "config.ask_first.title": "b7372087ab33",
+      "config.brave_key.description": "acae420f235c",
+      "config.brave_key.title": "c34a9ad35bd1",
+      "config.exa_key.description": "e9393115c313",
+      "config.exa_key.title": "7196eedbbd89",
+      "config.searxng.description": "eeb6eaec1b1a",
+      "config.searxng.title": "7058a57d3df4",
+      "config.tavily_key.description": "aaa34f8828bd",
+      "config.tavily_key.title": "a54ae075bb40",
+      "listing.description": "960ea5ad0b64",
+      "listing.name": "011196f1b91b"
+    }
+  },
+  "schema": "astra.plugin.locales/1",
+  "source": "en"
+}

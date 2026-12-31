@@ -1,0 +1,14 @@
+{
+  "config.ask_first.description": "If it is not set up or does not answer, the plugin asks the others you have set up.",
+  "config.ask_first.title": "Search first with",
+  "config.brave_key.description": "Create one at api-dashboard.search.brave.com.",
+  "config.brave_key.title": "Brave Search API key",
+  "config.exa_key.description": "Create one at dashboard.exa.ai.",
+  "config.exa_key.title": "Exa API key",
+  "config.searxng.description": "Your own search server, no key needed. For example, http://localhost:8080. Turn on JSON output in its settings.",
+  "config.searxng.title": "SearXNG address",
+  "config.tavily_key.description": "Create one at app.tavily.com.",
+  "config.tavily_key.title": "Tavily API key",
+  "listing.description": "Search the web in Astra with Brave Search, Tavily or Exa on your own API key, or with your own SearXNG",
+  "listing.name": "Other Web Search / Другой веб-поиск"
+}

@@ -1,0 +1,14 @@
+{
+  "config.ask_first.description": "Если этот сервис не настроен или не ответил, плагин спросит остальные настроенные.",
+  "config.ask_first.title": "Сначала искать через",
+  "config.brave_key.description": "Создаётся на api-dashboard.search.brave.com.",
+  "config.brave_key.title": "API-ключ Brave Search",
+  "config.exa_key.description": "Создаётся на dashboard.exa.ai.",
+  "config.exa_key.title": "API-ключ Exa",
+  "config.searxng.description": "Свой поисковый сервер, ключ не нужен. Например, http://localhost:8080. Включи в его настройках вывод в JSON.",
+  "config.searxng.title": "Адрес SearXNG",
+  "config.tavily_key.description": "Создаётся на app.tavily.com.",
+  "config.tavily_key.title": "API-ключ Tavily",
+  "listing.description": "Поиск в интернете для Astra через Brave Search, Tavily или Exa со своим API-ключом либо через свой SearXNG",
+  "listing.name": "Другой веб-поиск"
+}

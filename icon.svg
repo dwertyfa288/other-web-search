@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Other Web Search">
+  <title>Other Web Search</title>
+  <rect width="64" height="64" rx="15" fill="#0b7a6b"/>
+  <g fill="none" stroke="#ffffff" stroke-width="3.500" stroke-linecap="round">
+    <circle cx="28" cy="28" r="14"/>
+    <path d="M38.500 38.500 49 49" stroke-width="5.500"/>
+    <path d="M14.500 28h27M28 14.500c-7 8-7 19 0 27M28 14.500c7 8 7 19 0 27" stroke-width="2.500" opacity=".7"/>
+  </g>
+</svg>

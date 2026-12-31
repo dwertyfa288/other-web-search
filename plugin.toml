@@ -1,0 +1,62 @@
+[plugin]
+id = "other-web-search"
+# Astra 0.2.9 shows this name untranslated in its list of search providers.
+name = "Other Web Search / Другой веб-поиск"
+version = "0.2.0"
+description = "Search the web in Astra with Brave Search, Tavily or Exa on your own API key, or with your own SearXNG"
+author = "dwertyfa"
+license = "MIT"
+
+[entry]
+command = "target/release/other_web_search"
+
+[capabilities]
+web_search = true
+
+# Nothing of Astra is called: the plugin talks only to the search services that are set up.
+[permissions]
+
+# Astra on Windows sorts the fields by id, so `ask_first` comes first. The server's field is not called
+# an address: Astra erases every saved key when a field named so changes, and no key goes to this one.
+[config]
+schema = """
+{
+  "type": "object",
+  "properties": {
+    "ask_first": {
+      "type": "string",
+      "enum": ["Brave Search", "Tavily", "Exa", "SearXNG"],
+      "default": "Brave Search",
+      "title": "$config.ask_first.title",
+      "description": "$config.ask_first.description"
+    },
+    "brave_key": {
+      "type": "string",
+      "format": "password",
+      "default": "",
+      "title": "$config.brave_key.title",
+      "description": "$config.brave_key.description"
+    },
+    "tavily_key": {
+      "type": "string",
+      "format": "password",
+      "default": "",
+      "title": "$config.tavily_key.title",
+      "description": "$config.tavily_key.description"
+    },
+    "exa_key": {
+      "type": "string",
+      "format": "password",
+      "default": "",
+      "title": "$config.exa_key.title",
+      "description": "$config.exa_key.description"
+    },
+    "searxng": {
+      "type": "string",
+      "default": "",
+      "title": "$config.searxng.title",
+      "description": "$config.searxng.description"
+    }
+  }
+}
+"""
